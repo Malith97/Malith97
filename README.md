@@ -1,92 +1,75 @@
-# 👋 Hi, I'm Malith Ileperuma
+### 👨🏻‍💻 &nbsp;About Me
 
-### DevOps Engineer | Cloud Automation | Infrastructure as Code | Kubernetes | CI/CD
+Hello, I'm Malith Ileperuma, a DevOps Engineer focused on building reliable, scalable, and secure cloud infrastructure.
 
-I'm a DevOps Engineer focused on building resilient, scalable, and secure cloud platforms.  
-I design, automate, and operate delivery systems that help teams ship faster with reliability, visibility, and control.
+I specialize in cloud automation, infrastructure as code, CI/CD pipelines, Kubernetes platforms, monitoring, observability, and developer workflow optimization. I enjoy solving infrastructure challenges, automating repetitive work, improving deployment reliability, and helping engineering teams ship faster with confidence.
 
-Currently based in Finland, I work across cloud infrastructure, CI/CD optimization, platform engineering, Kubernetes operations, monitoring, incident response, and infrastructure automation.
+I have experience across AWS, Azure, Kubernetes, Terraform, Ansible, Docker, CI/CD tooling, monitoring platforms, and cloud security practices. I’m passionate about continuous improvement, platform reliability, and building systems that are easy to operate, maintain, and scale.
 
-🌐 **Portfolio:** [malithileperuma.com](https://www.malithileperuma.com)
+🌐 Portfolio: [www.malithileperuma.com](https://www.malithileperuma.com)
 
----
+<img width="50%" align="right" alt="Github Image" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
-## 🚀 About Me
+### 🎯 &nbsp;Focus Areas
 
-- DevOps Engineer with experience across software development, cloud automation, infrastructure as code, and CI/CD.
-- Hands-on with AWS, Azure, Kubernetes, Docker, Terraform, Ansible, Jenkins, GitLab CI, GitHub Actions, Prometheus, Grafana, Datadog, and CloudWatch.
-- Experienced in cloud migrations, cost optimization, secure platform engineering, and reliability improvements.
-- Passionate about automation, observability, resilient systems, and improving developer productivity.
-- Open to DevOps, Cloud, Platform Engineering, and SRE opportunities in Finland, the EU, and remote environments.
+- Cloud Infrastructure & Automation
+- Infrastructure as Code
+- Kubernetes Platform Engineering
+- CI/CD Pipeline Design & Optimization
+- Monitoring, Logging & Observability
+- Cloud Security & Access Management
+- Cost Optimization & Governance
+- Site Reliability & Incident Response
+- Developer Experience & Platform Engineering
 
----
+### 🛠 &nbsp;Tech Stack
 
-## 🛠 Tech Stack
-
-### ☁️ Cloud Platforms
-![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazonaws)&nbsp;
-![Azure](https://img.shields.io/badge/-Azure-05122A?style=flat&logo=microsoftazure)&nbsp;
-
-### ⚙️ Infrastructure as Code & Automation
-![Terraform](https://img.shields.io/badge/-Terraform-05122A?style=flat&logo=terraform)&nbsp;
-![Ansible](https://img.shields.io/badge/-Ansible-05122A?style=flat&logo=ansible)&nbsp;
-![GitOps](https://img.shields.io/badge/-GitOps-05122A?style=flat&logo=git)&nbsp;
-![Bash](https://img.shields.io/badge/-Bash-05122A?style=flat&logo=gnubash)&nbsp;
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-
-### 🐳 Containers & Orchestration
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)&nbsp;
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-05122A?style=flat&logo=kubernetes)&nbsp;
-![Helm](https://img.shields.io/badge/-Helm-05122A?style=flat&logo=helm)&nbsp;
-![Amazon EKS](https://img.shields.io/badge/-Amazon%20EKS-05122A?style=flat&logo=amazoneks)&nbsp;
-![ArgoCD](https://img.shields.io/badge/-ArgoCD-05122A?style=flat&logo=argo)&nbsp;
-
-### 🔁 CI/CD
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-05122A?style=flat&logo=githubactions)&nbsp;
-![GitLab CI](https://img.shields.io/badge/-GitLab%20CI-05122A?style=flat&logo=gitlab)&nbsp;
-![Jenkins](https://img.shields.io/badge/-Jenkins-05122A?style=flat&logo=jenkins)&nbsp;
-![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-05122A?style=flat&logo=azuredevops)&nbsp;
-
-### 📊 Monitoring & Observability
-![Prometheus](https://img.shields.io/badge/-Prometheus-05122A?style=flat&logo=prometheus)&nbsp;
-![Grafana](https://img.shields.io/badge/-Grafana-05122A?style=flat&logo=grafana)&nbsp;
-![Datadog](https://img.shields.io/badge/-Datadog-05122A?style=flat&logo=datadog)&nbsp;
-![CloudWatch](https://img.shields.io/badge/-CloudWatch-05122A?style=flat&logo=amazoncloudwatch)&nbsp;
-
-### 🔐 Security & Platform Engineering
-![IAM](https://img.shields.io/badge/-IAM-05122A?style=flat&logo=amazonaws)&nbsp;
-![RBAC](https://img.shields.io/badge/-RBAC-05122A?style=flat&logo=kubernetes)&nbsp;
-![Secrets Management](https://img.shields.io/badge/-Secrets%20Management-05122A?style=flat&logo=vault)&nbsp;
-![Network Policies](https://img.shields.io/badge/-Network%20Policies-05122A?style=flat&logo=kubernetes)&nbsp;
-
-### 💻 Programming & Databases
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![Go](https://img.shields.io/badge/-Go-05122A?style=flat&logo=go)&nbsp;
-![Rust](https://img.shields.io/badge/-Rust-05122A?style=flat&logo=rust)&nbsp;
+![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazonwebservices&logoColor=FF9900)&nbsp;
+![Azure](https://img.shields.io/badge/-Azure-05122A?style=flat&logo=microsoftazure&logoColor=0078D4)&nbsp;
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-05122A?style=flat&logo=kubernetes&logoColor=326CE5)&nbsp;
+![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker&logoColor=2496ED)&nbsp;
+![Terraform](https://img.shields.io/badge/-Terraform-05122A?style=flat&logo=terraform&logoColor=7B42BC)\
+![Ansible](https://img.shields.io/badge/-Ansible-05122A?style=flat&logo=ansible&logoColor=EE0000)&nbsp;
+![Helm](https://img.shields.io/badge/-Helm-05122A?style=flat&logo=helm&logoColor=0F1689)&nbsp;
+![ArgoCD](https://img.shields.io/badge/-ArgoCD-05122A?style=flat&logo=argo&logoColor=EF7B4D)&nbsp;
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-05122A?style=flat&logo=githubactions&logoColor=2088FF)&nbsp;
+![GitLab CI](https://img.shields.io/badge/-GitLab%20CI-05122A?style=flat&logo=gitlab&logoColor=FC6D26)\
+![Jenkins](https://img.shields.io/badge/-Jenkins-05122A?style=flat&logo=jenkins&logoColor=D24939)&nbsp;
+![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-05122A?style=flat&logo=azuredevops&logoColor=0078D7)&nbsp;
+![Prometheus](https://img.shields.io/badge/-Prometheus-05122A?style=flat&logo=prometheus&logoColor=E6522C)&nbsp;
+![Grafana](https://img.shields.io/badge/-Grafana-05122A?style=flat&logo=grafana&logoColor=F46800)&nbsp;
+![Datadog](https://img.shields.io/badge/-Datadog-05122A?style=flat&logo=datadog&logoColor=632CA6)\
+![CloudWatch](https://img.shields.io/badge/-CloudWatch-05122A?style=flat&logo=amazoncloudwatch&logoColor=FF4F8B)&nbsp;
+![Linux](https://img.shields.io/badge/-Linux-05122A?style=flat&logo=linux&logoColor=FCC624)&nbsp;
+![Bash](https://img.shields.io/badge/-Bash-05122A?style=flat&logo=gnubash&logoColor=4EAA25)&nbsp;
+![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python&logoColor=3776AB)&nbsp;
+![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git&logoColor=F05032)\
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql&logoColor=4169E1)&nbsp;
+![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb&logoColor=47A248)&nbsp;
+![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
+![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
 ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql)&nbsp;
-![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)&nbsp;
 
----
-
-## 🏆 Certifications
-
-- AWS Certified Solutions Architect – Associate
-- Microsoft Certified Azure Administrator Associate
-- Microsoft Certified Azure Security Engineer Associate
-- Certified Kubernetes Administrator
-
----
-
-## 💼 Professional Focus
+### ⚙️ &nbsp;Professional Snapshot
 
 ```yaml
-current_focus:
+name: Malith Ileperuma
+role: DevOps Engineer
+location: Finland
+portfolio: www.malithileperuma.com
+
+currently_focused_on:
   - Cloud infrastructure automation
-  - Kubernetes platform engineering
-  - CI/CD pipeline optimization
+  - Kubernetes operations
   - Infrastructure as Code
-  - Cloud cost optimization
+  - CI/CD optimization
   - Monitoring and observability
-  - Secure DevOps practices
-  - Site reliability and incident response
+  - Cloud security and reliability
+  - Developer experience
+
+interested_in:
+  - DevOps Engineering
+  - Cloud Engineering
+  - Platform Engineering
+  - Site Reliability Engineering
+  - Infrastructure Automation
